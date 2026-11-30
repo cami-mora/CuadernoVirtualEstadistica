@@ -1,0 +1,15 @@
+.tr-scroll{overflow:auto;margin:12px 0}.tr-page table{border-collapse:collapse;width:100%;font-size:13px;color:#244b60}.tr-page td,.tr-page th{border:1px solid #cbdde3;padding:7px;text-align:center;white-space:nowrap}.tr-page th{background:#edf4f6}.tr-page input,.tr-page select{border:1px solid #bdd1dd;border-radius:5px;padding:7px;color:#173b5a;background:white;max-width:100%}.tr-page td input{width:75px}.tr-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}.tr-controls label{font-size:13px}.tr-controls input[type=number]{width:90px}.tr-controls button{padding:9px;border:1px solid #b9ced4;border-radius:5px;background:#edf5f3;color:#163b38;font-weight:700;cursor:pointer}.tr-page .tr-selected{background:#b4e2c8}.tr-page .tr-zero{color:#607680}.tr-page p{overflow-wrap:anywhere}.tr-page .tr-error{color:#973f34}.tr-page .tr-good{color:#2f644f}
+
+/* Closed grid, scoped to Unit III; override the notebook last-row rule. */
+.tr-page .tr-scroll{max-width:100%;min-width:0;overflow-x:auto;}
+.tr-page .tr-scroll .tr-scroll{margin:0;}
+.tr-page .tr-scroll table{border:1px solid #cbdde3;min-width:max-content;}
+.tr-page .tr-scroll table th,.tr-page .tr-scroll table td,.tr-page .tr-scroll tbody tr:last-child td{border:1px solid #cbdde3;text-align:center;vertical-align:middle;font-variant-numeric:tabular-nums;}
+.tr-page .tr-scroll td input{box-sizing:border-box;text-align:center;}
+
+
+/* Matrix frame belongs to the table itself, including when horizontally scrolled. */
+.tr-page table.tr-matrix { border-collapse: separate !important; border-spacing: 0 !important; border: 1px solid #9fbac8 !important; border-bottom: 2px solid #9fbac8 !important; margin: 0; }
+.tr-page table.tr-matrix tr > :is(th,td) { border: 0; border-right: 1px solid #cbdde3; border-bottom: 1px solid #cbdde3; }
+.tr-page table.tr-matrix tr > :last-child { border-right: 0; }
+.tr-page table.tr-matrix tbody tr:last-child > td { border-bottom: 1px solid #9fbac8 !important; }
